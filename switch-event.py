@@ -8,7 +8,7 @@ import json, subprocess, sys
 
 import os
 API_KEY  = os.environ.get("N8N_API_KEY") or open(".env").read().strip().split("N8N_API_KEY=")[-1].splitlines()[0]
-BASE_URL = "https://hitorigs.zeabur.app"
+BASE_URL = "https://n8n.hitorigs.live"
 
 # 三條需要更新的 workflow ID
 WORKFLOW_IDS = {

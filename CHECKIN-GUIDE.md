@@ -19,7 +19,7 @@
 |------|------|
 | 前端 | https://hitorigs.github.io/meetup-checkin/ |
 | Google Sheets | Sheet ID: `1K93cUNMpk4VuekLsBIPOIVqE01SZiqe2Ak9TdpB52_A` |
-| n8n | https://hitorigs.zeabur.app |
+| n8n | https://n8n.hitorigs.live |
 
 ### n8n Workflows
 
